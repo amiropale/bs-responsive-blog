@@ -1,0 +1,130 @@
+:root {
+    --color-main900: #01473E;
+    --color-main800: #005E53;
+    --color-main700: #02A28F;
+    --color-main600: #33978B;
+    --color-main500: #66B1A8;
+    --color-main400: #D9D9D9;
+    --color-main300: #CCE5E2;
+    --color-main200: #E6F3F1;
+}
+
+
+body {
+  font-family: "Montserrat", sans-serif;
+}
+
+/* VARAIABLES */
+
+.bg-main200 {
+    background-color: var(--color-main200) !important;
+}
+
+.bg-main300 {
+    background-color: var(--color-main300) !important;
+}
+
+.bg-main400 {
+    background-color: var(--color-main400) !important;
+}
+
+.bg-main500 {
+    background-color: var(--color-main500) !important;
+}
+
+.bg-main600 {
+    background-color: var(--color-main600) !important;
+}
+
+.bg-main700 {
+    background-color: var(--color-main700) !important;
+    color: #fff;
+}
+
+.bg-main800 {
+    background-color: var(--color-main800) !important;
+    color: #fff;
+}
+
+.bg-main900 {
+    background-color: var(--color-main900) !important;
+    color: #fff;
+}
+
+.text-main200 {
+    color: var(--color-main200) !important;
+}
+
+.text-main300 {
+    color: var(--color-main300) !important;
+}
+
+.text-main400 {
+    color: var(--color-main400) !important;
+}
+
+.text-main500 {
+    color: var(--color-main500) !important;
+}
+
+.text-main600 {
+    color: var(--color-main600) !important;
+}
+
+.text-main700 {
+    color: var(--color-main700) !important;
+}
+
+.text-main800 {
+    color: var(--color-main800) !important;
+}
+
+.text-main900 {
+    color: var(--color-main900) !important;
+}
+
+
+
+
+
+/* CUSTOM CLASSES */
+
+.mw-140px {
+    max-width: 140px;
+}
+
+@media (min-width: 767.98px) {
+  .mw-md-240px {
+    max-width: 240px;
+  }
+}
+
+@media (min-width: 991.98px) {
+  .mwh-lg {
+    max-width: 80px;
+    max-height: 80px;
+  }
+  .me-lg-112px {
+    margin-right: 112px;
+  }
+}
+
+@media (min-width: 1199.98px) {
+  .mwh-xl {
+    max-width: 100px;
+    max-height: 100px;
+  }
+  .me-xl-220px {
+    margin-right: 220px;
+  }
+}
+
+@media (min-width: 1399.98px) {
+  .mwh-xxl {
+    max-width: 150px;
+    max-height: 150px;
+  }
+  .me-xxl-280px {
+    margin-right: 280px;
+  }
+}
