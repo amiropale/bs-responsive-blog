@@ -53,10 +53,9 @@ This blog design is composed of **three main pages**:
 - **Font Awesome / Remix Icons** (optional)
 - **Google Fonts**
 
----
 
 ## 📂 Project Structure
-
+```
 project/
 │
 ├── index.html # Home page (latest posts)
@@ -72,13 +71,13 @@ project/
 │ └── main.js # Optional JavaScript (for menu, search, etc.)
 │
 └── README.md # Project documentation
----
+```
 
 ## 🚀 Getting Started
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/yourusername/simple-bootstrap-blog.git
+git clone https://github.com/amiropale/simple-bootstrap-blog.git
 ```
 ### 2. Open Locally
 
